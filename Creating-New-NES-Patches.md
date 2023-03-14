@@ -105,3 +105,6 @@ Now, let's compare that to the RA Hash on the game's [Linked Hashes page](https:
 What do we see under `Digital Devil Story - Megami Tensei (En) (Stardust Crusaders) (1.0).nes`![](https://static.retroachievements.org/assets/images/labels/nointro.png) ![](https://static.retroachievements.org/assets/images/labels/rapatches.png)?
 
 `9070a50282df3937a9b90358dc97aa31` ! 🥳
+
+This may seem like a lot of work, but it goes by pretty quick once you've done it a few hundred times.
+
