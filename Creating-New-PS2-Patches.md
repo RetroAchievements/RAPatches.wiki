@@ -2,7 +2,7 @@
 
 The writeup below will explain a way to change a PS2 game's RA hash without changing the serial. PCSX2 uses the serial in order to detect which game you are playing and applies the fixes it has to that game. To get a better understanding of the fixes for your game, you should view [PCSX2's Compatibility page](https://pcsx2.net/compat/). You may be able to change the serial and apply the fixes manually; however, when the user goes to update their emulator, they will lose it and need to place the file back into PCSX2.
 
-### Recommended Programs
+### What You Need
 - HxD: [Download](https://mh-nexus.de/en/hxd/) (do not substitute with Notepad; you will corrupt the ISO that way)
 - Apache PS2: [Download](https://gamebanana.com/tools/6653) (does not require an install!)
 
@@ -23,3 +23,4 @@ The writeup below will explain a way to change a PS2 game's RA hash without chan
 14. You should get a message saying the operation completed successfully.
 15. Open PCSX2 and load the ISO, which should now have a different RA Hash and retain the serial.
 
+The above example uses `SLUS`, which is the regional part of the serial. You may run into other serials that start with `SLPM`, `SLES`, `SLED`, `SLKA`, etc. You can find most serial numbers on [Redump's website](http://redump.org/discs/system/ps2/). 
