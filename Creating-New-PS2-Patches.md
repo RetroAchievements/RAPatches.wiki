@@ -1,5 +1,3 @@
-## Creating New PS2 Patches
-
 The writeup below will explain a way to change a PS2 game's RA hash without changing the serial. PCSX2 uses the serial in order to detect which game you are playing and applies the fixes it has to that game. To get a better understanding of the fixes for your game, you should view [PCSX2's Compatibility page](https://pcsx2.net/compat/). You may be able to change the serial and apply the fixes manually; however, when the user goes to update their emulator, they will lose it and need to place the file back into PCSX2.
 
 ### Recommended Programs
