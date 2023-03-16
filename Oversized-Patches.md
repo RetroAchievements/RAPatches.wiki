@@ -4,6 +4,6 @@ The following is a list of patches that are unavailable due to their size and th
 | :-: | :-: | :-: | :-: |
 |[7th Dragon 2020](https://retroachievements.org/game/16452) | PSP | v0.91 English Patch | [romhacking.net page](https://www.romhacking.net/translations/2621/) |
 |[Battle Blues](https://retroachievements.org/game/8276) | 3DO | v1.01 English Patch | [GitHub project page](https://github.com/jeremydecola/Battle-Blues-Translation) |
-
+|[Digimon World Re:Digitize](https://retroachievements.org/game/3935) | PSP | v1.1 English Patch | [romhacking.net page](https://www.romhacking.net/translations/1965/) |
 
 
