@@ -8,5 +8,5 @@ The following is a list of patches that are unavailable due to their size and th
 |[Final Fantasy Type-0](https://retroachievements.org/game/3919) | PSP | v2.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/1966/) |
 |[Eiyuu Densetsu - Ao no Kiseki](https://retroachievements.org/game/10513) | PSP | v15 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3679/) |
 |[SD Gundam G Generation Overworld](https://retroachievements.org/game/21687) | PSP | v1.1 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3029/) |
-|[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page] (https://www.romhacking.net/translations/6606/) |
+|[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6606/) |
 
