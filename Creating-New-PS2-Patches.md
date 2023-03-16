@@ -18,7 +18,7 @@ The writeup below will explain a way to change a PS2 game's RA hash without chan
 9. Once you have made the change, save the copied `SLUS_###.##` file.
 10. Open Apache PS2 and load the copied ISO.
 11. In the right panel, select the `SLUS_###.##` file.
-12. Go to ISO Tools -> Updated Selected File.
+12. Go to ISO Tools -> Update Selected File.
 13. Select the copied `SLUS_###.##` file that you modified.
 14. You should get a message saying the operation completed successfully.
 15. Open PCSX2 and load the ISO, which should now have a different RA Hash and retain the serial.
