@@ -8,6 +8,7 @@ The following is a list of patches that are unavailable due to their size and th
 |[Eiyuu Densetsu - Ao no Kiseki](https://retroachievements.org/game/10513) | PSP | v15 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3679/) |
 |[Final Fantasy Type-0](https://retroachievements.org/game/3919) | PSP | v2.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/1966/) |
 |[Golem no Maigo](https://retroachievements.org/game/20247) | Dreamcast | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/5303/) |
+|[Panzer Front](https://retroachievements.org/game/21894) | Dreamcast | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6463/) |
 |[Resident Evil CODE: Veronica X](https://retroachievements.org/game/3866) | Dreamcast | English Patch | N/A |
 |[SD Gundam G Generation Overworld](https://retroachievements.org/game/21687) | PSP | v1.1 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3029/) |
 |[Valkyria Chronicles 2](https://retroachievements.org/game/14662) | PSP | Undub | N/A |
