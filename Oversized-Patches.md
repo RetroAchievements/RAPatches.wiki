@@ -1,4 +1,4 @@
-The following is a list of patches that are unavailable due to their size and the method of obtaining them, if any:
+The following is a list of patches that are unavailable in this repo due to their size and the method of obtaining them, if any:
 
 | Game | Console | Patch Description | Source |
 | :-: | :-: | :-: | :-: |
