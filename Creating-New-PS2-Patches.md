@@ -21,6 +21,6 @@ The writeup below will explain a way to change a PS2 game's RA hash without chan
 12. Go to ISO Tools -> Update Selected File.
 13. Select the copied `SLUS_###.##` file that you modified.
 14. You should get a message saying the operation completed successfully.
-15. Open PCSX2 and load the ISO, which should now have a different RA Hash and retain the serial.
+15. Open PCSX2 and load the ISO, which should now have a different RA Hash and retains the serial.
 
 The above example uses `SLUS`, which is the regional part of the serial. You may run into other serials that start with `SLPM`, `SLES`, `SLED`, `SLKA`, etc. You can find most serial numbers on [Redump's website](http://redump.org/discs/system/ps2/). 
