@@ -9,8 +9,8 @@ The following is a list of patches that are unavailable in this repo due to thei
 |[Final Fantasy Type-0](https://retroachievements.org/game/3919) | PSP | v2.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/1966/) |
 |[Golem no Maigo](https://retroachievements.org/game/20247) | Dreamcast | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/5303/) |
 |[Panzer Front](https://retroachievements.org/game/21894) | Dreamcast | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6463/) |
-|[Resident Evil CODE: Veronica X](https://retroachievements.org/game/3866) | Dreamcast | English Patch | N/A |
 |[SD Gundam G Generation Overworld](https://retroachievements.org/game/21687) | PSP | v1.1 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3029/) |
+|[Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) | PS2 | Undub/Original BGM | [Persona 3 FES Mod Page](https://gamebanana.com/mods/292547) |
 |[Valkyria Chronicles 2](https://retroachievements.org/game/14662) | PSP | Undub | N/A |
 |[Valkyrie Profile: Lenneth](https://retroachievements.org/managehashes.php?g=14169) | PSP | Undub | N/A |
 |[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6606/) |
