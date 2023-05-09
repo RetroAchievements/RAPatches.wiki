@@ -6,4 +6,4 @@ Welcome to the RAPatches wiki!
 - [PS2 Patches](Creating-Subset-Patches-for-PS2)
 
 ## Charts and Other Info
-- [Here] is an incomplete list of patches that are not included in the repository and why.
+- [Here](Not-Included) is an incomplete list of patches that are not included in the repository and why.
