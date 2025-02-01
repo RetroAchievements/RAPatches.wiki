@@ -1,4 +1,4 @@
-## How Do I Create a Subset?
+## How Do I Create a Subset Patch?
 In their current state, subsets require a patch to modify the ROM. This ensures that the hash will be different so it can be linked to a separate entry. You should not use existing patches or alternate versions of the ROM since this can flag the hash when ran against existing DATs. In other words, the hash needs to be **unique**. 
 
 If you do not know how to create one of these patches, you can contact [RAdmin](https://retroachievements.org/user/RAdmin) and request for one to be made. 
