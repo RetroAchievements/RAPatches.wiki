@@ -11,7 +11,11 @@ The following is a WIP list of patches that are unavailable in this repo, why, a
 |[Panzer Front](https://retroachievements.org/game/21894) | Dreamcast | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6463/) | Exceeds 100MB |
 |[SD Gundam G Generation Overworld](https://retroachievements.org/game/21687) | PSP | v1.1 English Patch | [romhacking.net page](https://www.romhacking.net/translations/3029/) | Exceeds 100MB |
 |[Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) | PS2 | Undub/Original BGM | [Persona 3 FES Mod Page](https://gamebanana.com/mods/292547) | Exceeds 100MB |
-|[Valkyria Chronicles 2](https://retroachievements.org/game/14662) | PSP | Undub | N/A | Exceeds 100MB |
-|[Valkyrie Profile: Lenneth](https://retroachievements.org/managehashes.php?g=14169) | PSP | Undub | N/A | Exceeds 100MB |
 |[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6606/) | Exceeds 100MB |
 
+Some patches are both too big for the RAPatches repo and no longer available from their author/original source. They have been added to archive.org:
+
+| Game | Console | Patch Description | Patch Link |
+| :-: | :-: | :-: | :-: |
+| [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552) | PS2 | (En) (v0.13.2) | Pending |
+| [Resident Evil 4 - Winter of Middle Night](https://retroachievements.org/game/33782) | PS2 | (v1.0) | [Archive.org](https://archive.org/details/resident-evil-4-winter-of-middle-night-v-1.0-the-syndrome-games) |
