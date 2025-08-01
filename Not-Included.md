@@ -18,4 +18,5 @@ Some patches are both too big for the RAPatches repo and no longer available fro
 | Game | Console | Patch Description | Patch Link |
 | :-: | :-: | :-: | :-: |
 | [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552) | PS2 | v0.13.2 (En) | [Archive.org](https://archive.org/details/dragon-ball-z-budokai-tenkaichi-4-en-v-0.13.2-team-bt-4) |
+| [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552) | PS2 | v0.13.2 (Es) | [Archive.org](https://archive.org/details/dragon-ball-z-budokai-tenkaichi-4-es-v-0.13.2-team-bt-4) |
 | [Resident Evil 4 - Winter of Middle Night](https://retroachievements.org/game/33782) | PS2 | v1.0 | [Archive.org](https://archive.org/details/resident-evil-4-winter-of-middle-night-v-1.0-the-syndrome-games) |
