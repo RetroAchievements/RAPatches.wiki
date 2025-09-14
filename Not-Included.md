@@ -14,3 +14,4 @@ The following is a WIP list of patches that are unavailable in this repo, why, a
 |[Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) | PS2 | Undub/Original BGM | [Persona 3 FES Mod Page](https://gamebanana.com/mods/292547) | Exceeds 100MB |
 |[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6606/) | Exceeds 100MB |
 
+See also: [RAPatches on Archive.org](https://github.com/RetroAchievements/RAPatches/wiki/RAPatches-on-Archive.org)
