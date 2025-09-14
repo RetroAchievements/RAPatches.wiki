@@ -14,11 +14,3 @@ The following is a WIP list of patches that are unavailable in this repo, why, a
 |[Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) | PS2 | Undub/Original BGM | [Persona 3 FES Mod Page](https://gamebanana.com/mods/292547) | Exceeds 100MB |
 |[Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta](https://retroachievements.org/game/18702) | PSP | v1.0 English Patch | [romhacking.net page](https://www.romhacking.net/translations/6606/) | Exceeds 100MB |
 
-Some patches are both too big for the RAPatches repo and no longer available from their author/original source. They have been added to archive.org:
-
-| Game | Console | Patch Description | Patch Link |
-| :-: | :-: | :-: | :-: |
-| [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552) | PS2 | v0.13.2 (En) | [Archive.org](https://archive.org/details/dragon-ball-z-budokai-tenkaichi-4-en-v-0.13.2-team-bt-4) |
-| [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552) | PS2 | v0.13.2 (Es) | [Archive.org](https://archive.org/details/dragon-ball-z-budokai-tenkaichi-4-es-v-0.13.2-team-bt-4) |
-| [Resident Evil 4 - Winter of Middle Night](https://retroachievements.org/game/33782) | PS2 | v1.0 | [Archive.org](https://archive.org/details/resident-evil-4-winter-of-middle-night-v-1.0-the-syndrome-games) |
-| [Dino Crisis (USA)](https://retroachievements.org/game/3504) | Dreamcast | (Ru) (ViT Co.,Akella,Dreamrus) | [Archive.org](https://archive.org/details/dino-crisis-usa-ru-vi-t-co.-akella-dreamrus-track-3) |
