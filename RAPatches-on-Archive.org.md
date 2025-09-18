@@ -17,6 +17,14 @@ You can find the current "collection" here: https://archive.org/details/rapatche
 - [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552)  - Dragon Ball Z - Budokai Tenkaichi 4 (En) (v0.13.2) (TeamBT4)
 - [Dragon Ball Z: Budokai Tenkaichi 4](https://retroachievements.org/game/21552)  - Dragon Ball Z - Budokai Tenkaichi 4 (Es) (v0.13.2) (TeamBT4)
 - [Resident Evil 4 - Winter of Middle Night](https://retroachievements.org/game/33782)  - Resident Evil 4 - Winter of Middle Night (v1.0) (The Syndrome Games)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Undub - Original BGM) (v1.01) (Fei)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Undub - Remix BGM) (v1.01) (Fei)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Direct Commands) (v1.1) (TGE)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Direct Commands) (v1.1) (TGE) (Undub - Original BGM) (v1.01) (Fei)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Direct Commands) (v1.1) (TGE) (Undub - Remix BGM) (v1.01) (Fei)
+- [Shin Megami Tensei: Persona 3 FES](https://retroachievements.org/game/2657) - Shin Megami Tensei - Persona 3 FES (USA) (Es) (v1.1b) (TraduSquare)
+  - Note: The patcher for this is below 100MB and I was able to add it to this repo. The patch on archive.org is an xdelta that would not fit.
+
 
 **Sony - PlayStation Portable**
 - [Ys vs. Sora no Kiseki: Alternative Saga](https://retroachievements.org/game/3725)  - Ys vs. Sora no Kiseki - Alternative Saga (Japan) (En) (v1.0) (The GeoFront)
